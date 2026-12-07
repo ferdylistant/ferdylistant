@@ -136,13 +136,14 @@ const ferdy = {
 ## 📊 GitHub Analytics
  
 <p align="center">
-  <img height="170" src="https://ferdy-readme-stats.vercel.app/api?username=ferdylistant&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://ferdy-readme-stats.vercel.app/api?username=ferdylistant&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&v=2" alt="GitHub stats" />
   <img height="170" src="https://ferdy-readme-stats.vercel.app/api/top-langs/?username=ferdylistant&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
  
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ferdylistant&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
 
  
 ---
