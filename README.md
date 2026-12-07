@@ -73,7 +73,7 @@ const ferdy = {
       <p>My personal site: engineering portfolio with an interactive, tactile front end and a project journal.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://portfolio-ferdy-mu.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <a href="https://portfolio-ferdy-mu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
       </p>
     </td>
   </tr>
@@ -83,7 +83,7 @@ const ferdy = {
       <p>E-commerce storefront — product catalog, cart and checkout flow in a modern web shop.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://dummy-store-bay.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <a href="https://dummy-store-bay.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
       </p>
     </td>
 
@@ -92,7 +92,7 @@ const ferdy = {
       <p>Interactive web experience about AI, built for an Indonesian-speaking audience.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://petualangan-ai-hebat.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <a href="https://petualangan-ai-hebat.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
       </p>
     </td>
   </tr>
