@@ -68,31 +68,30 @@ const ferdy = {
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center">
       <h3>🎨 <a href="https://github.com/ferdylistant/Portfolio-Creative-Engineering">Portfolio — Creative Engineering</a></h3>
       <p>My personal site: engineering portfolio with an interactive, tactile front end and a project journal.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://portfolio-ferdy-mu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <a href="https://portfolio-ferdy-mu.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" alt="Live demo" /></a>
       </p>
     </td>
   </tr>
   <tr>
-        <td width="50%" valign="top">
+    <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/ferdylistant/Dummy-Store">Dummy Store</a></h3>
       <p>E-commerce storefront — product catalog, cart and checkout flow in a modern web shop.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://dummy-store-bay.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <a href="https://dummy-store-bay.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" alt="Live demo" /></a>
       </p>
     </td>
-
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/ferdylistant/Petualangan-AI-Hebat">Petualangan AI Hebat</a></h3>
       <p>Interactive web experience about AI, built for an Indonesian-speaking audience.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://petualangan-ai-hebat.vercel.app" target="_blank"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <a href="https://petualangan-ai-hebat.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" alt="Live demo" /></a>
       </p>
     </td>
   </tr>
@@ -101,17 +100,17 @@ const ferdy = {
       <h3>🍱 <a href="https://github.com/ferdylistant/Catering-Ordering-with-Codeigniter-3">Catering Ordering System</a></h3>
       <p>Online catering orders with Google login, a chatbot and Midtrans payment gateway.</p>
       <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/CodeIgniter_3-EF4223?style=flat-square&logo=codeigniter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Midtrans-002855?style=flat-square" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/CodeIgniter_3-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter 3" />
+        <img src="https://img.shields.io/badge/Midtrans-002855?style=flat-square" alt="Midtrans" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🖼️ <a href="https://github.com/ferdylistant/kiniko-art-management">Kiniko Art Management</a></h3>
       <p>Management system for an art business — catalog, records and day-to-day operations.</p>
       <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
       </p>
     </td>
   </tr>
@@ -135,26 +134,23 @@ const ferdy = {
 ---
 
 ## 📊 GitHub Analytics
- 
+
 <p align="center">
   <img height="170" src="https://ferdy-readme-stats.vercel.app/api?username=ferdylistant&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&v=2" alt="GitHub stats" />
   <img height="170" src="https://ferdy-readme-stats.vercel.app/api/top-langs/?username=ferdylistant&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
- 
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ferdylistant&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-
- 
 ---
-
 
 ## 🧭 Right Now
 
 | 🔭 Building | 🌱 Exploring | 🤝 Open to |
 |:--|:--|:--|
-| web.aisystem.id | Distributed systems | ERP Systems |
+| [web.aisystem.id](https://web.aisystem.id) | Distributed systems | ERP Systems |
 | Creative Engineering portfolio | Go for backend services | Full-time engineering roles |
 | Landing pages & web apps | Three.js / creative coding | Mentoring & collaboration |
 
