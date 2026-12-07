@@ -83,7 +83,7 @@ const ferdy = {
       <p>Store API playground — a collection of mock e-commerce endpoints for prototyping front ends.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://dummy-store-api-sage.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <a href="https://dummy-store-api-bay.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
