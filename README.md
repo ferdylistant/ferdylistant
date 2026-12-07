@@ -78,14 +78,15 @@ const ferdy = {
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+        <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/ferdylistant/Dummy-Store">Dummy Store</a></h3>
-      <p>Store API playground — a collection of mock e-commerce endpoints for prototyping front ends.</p>
+      <p>E-commerce storefront — product catalog, cart and checkout flow in a modern web shop.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <a href="https://dummy-store-api-bay.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
+        <a href="https://dummy-store-bay.vercel.app"><img src="https://img.shields.io/badge/demo-live-success?style=flat-square&logo=vercel" /></a>
       </p>
     </td>
+
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/ferdylistant/Petualangan-AI-Hebat">Petualangan AI Hebat</a></h3>
       <p>Interactive web experience about AI, built for an Indonesian-speaking audience.</p>
